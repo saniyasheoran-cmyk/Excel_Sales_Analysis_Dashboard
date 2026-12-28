@@ -46,15 +46,15 @@ The cleaned dataset shown below uses standardized labels, readable dates, an Exc
 
 ### Before Cleaning
 
-![Raw sales data](images/uncleaned_dataset.png)
+![Raw sales data](uncleaned_dataset.png)
 
 ### After Cleaning
 
-![Cleaned sales data](images/cleaned_dataset.png)
+![Cleaned sales data](cleaned_dataset.png)
 
 ## Dashboard and KPIs
 
-![Final sales analysis dashboard](images/dashboard.png)
+![Final sales analysis dashboard](dashboard.png)
 
 The Excel dashboard includes three headline KPIs:
 
